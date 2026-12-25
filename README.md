@@ -188,4 +188,5 @@ Feedstock Maintainers
 =====================
 
 * [@Marcin-kowalczyk-polenergia](https://github.com/Marcin-kowalczyk-polenergia/)
+* [@UKIbash](https://github.com/UKIbash/)
 
