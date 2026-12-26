@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e2288da2a167ee75ad313b747d2dd43f22b1034f164fe42738bb65cb014daaf8
+  sha256: 50207e975b7cba6cd96e0b157abb69abdd66deeba76025d8bb6c9a3c3f5df701
 
 build:
   noarch: python
