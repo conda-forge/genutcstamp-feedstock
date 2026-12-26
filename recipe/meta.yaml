@@ -30,7 +30,7 @@ test:
     - GenUTCStamp
   commands:
     - pip check
-    - python tests/test_basic.py
+    - python -I tests/test_basic.py
   requires:
     - python {{ python_min }}
     - pip
